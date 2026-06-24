@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Ticket</title>
+  <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+  <div class="logo">BookWithMe</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="movie.php">Movies</a></li>
+    <li><a href="event.html">Events</a></li>
+  </ul>
+
+  <div class="auth-buttons">
+     <a href="auth/login.html">Login</a>
+    <a href="auth/signup.html">Sign Up</a>
+  </div>
+</nav>
+
+  </header>
+
+  <h1 id="movie-name">Booking Form</h1>
+
+  <form class="booking-form">
+    <label>Name:</label>
+    <input type="text" required>
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Tickets:</label>
+    <input type="number" min="1" max="10" required>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+
+  <script>
+    // ✅ Get the values from URL
+    const params = new URLSearchParams(window.location.search);
+    const movieName = params.get("movie");
+    const eventName = params.get("event");
+
+    // ✅ Show correct title based on what was clicked
+    if (movieName) {
+      document.getElementById("movie-name").innerText = "Booking for Movie: " + movieName;
+    } else if (eventName) {
+      document.getElementById("movie-name").innerText = "Booking for Event: " + eventName;
+    } else {
+      document.getElementById("movie-name").innerText = "Booking Form";
+    }
+  </script>
+
+</body>
+</html>
+

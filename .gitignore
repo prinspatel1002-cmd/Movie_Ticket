@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment overrides (copy from includes/config.example.php)
+includes/config.local.php
+
+# Logs
+*.log

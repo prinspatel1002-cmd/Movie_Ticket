@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+
+  <style>
+    /* ---------------- Navbar (from index.html) ---------------- */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #f5f5f5;
+      box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #e60023;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      font-size: 16px;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #e60023;
+    }
+
+    .auth-buttons {
+      display: none;
+    }
+
+    /* ---------------- Form styling ---------------- */
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+      color: #333;
+    }
+
+    .form-container {
+      width: 300px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-container label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-container input {
+      width: 90%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .form-container button {
+      width: 96%;
+      padding: 10px;
+      border: none;
+      background-color: #e60023;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .form-container button:hover {
+      background-color: #b3001a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar exactly same as index.html -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">BookWithMe</div>
+
+      <ul class="nav-links">
+        <li><a href="../index.php">Home</a></li>
+        <li><a href="../movie.php">Movies</a></li>
+        <li><a href="../event.php">Events</a></li>
+      </ul>
+
+      <div class="auth-buttons">
+        <!-- Hidden for signup page -->
+      </div>
+    </nav>
+  </header>
+
+  <h2>Sign Up</h2>
+
+  <div class="form-container">
+    <form action="signup.php" method="POST">
+  <label>Name:</label>
+  <input type="text" name="name" required>
+
+  <label>Email:</label>
+  <input type="email" name="email" required>
+
+  <label>Password:</label>
+  <input type="password" name="password" required>
+
+  <button type="submit">Sign Up</button>
+</form>
+
+  </div>
+
+</body>
+</html>
